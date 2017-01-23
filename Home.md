@@ -1,4 +1,4 @@
-Welcome to the Memoery.box wiki!
+Welcome to the Memory.box wiki!
 
 
 Final project for Intro to computational media class with Daniel Shiffman. 
